@@ -1,8 +1,8 @@
 class Tanat < Formula
   desc "High-quality caffeination: keep a Mac awake, lid closed included"
   homepage "https://github.com/timdarcet/tanat"
-  url "https://github.com/timdarcet/tanat/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "00d0f919cca30b1575aec349424610acfb049a843cf1191a6807ee37d5a8c47c"
+  url "https://github.com/timdarcet/tanat/archive/refs/tags/v0.1.1.tar.gz"
+  sha256 "728980f24ccbeb9e7c39a134ee88407c5268f704c67d78719e2af63edb53ca55"
   license "MIT"
 
   depends_on :macos
